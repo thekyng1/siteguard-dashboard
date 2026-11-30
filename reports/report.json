@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-11-29T13:57:21.315Z",
+  "publishedAt": "2026-11-30T16:33:46.083Z",
   "clients": [
     {
       "clientId": "github-profile-demo",
       "url": "https://github.com/thekyng1",
-      "scannedAt": "2026-11-29T13:56:54.618Z",
+      "scannedAt": "2026-11-30T16:33:14.390Z",
       "maxPages": 25,
       "brokenLinks": [],
       "transientCount": 0,
@@ -17,7 +17,7 @@
         "hasHorizontalScroll": false
       },
       "pageSpeed": {
-        "ttfbPlusLoadMs": 85
+        "ttfbPlusLoadMs": 135
       }
     }
   ]
